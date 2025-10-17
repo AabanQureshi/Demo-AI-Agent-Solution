@@ -1,6 +1,5 @@
 ﻿using Demo_AI_Agent.Agents;
-using Demo_AI_Agent.Agents.ChatClient;
-using Demo_AI_Agent.Data;
+using Demo_AI_Agent.Agents.CustomChatClient;
 using Demo_AI_Agent.Data.DbModels;
 using Demo_AI_Agent.Infrastructure.Services.Implementations;
 using Demo_AI_Agent.Infrastructure.Services.Interfaces;
@@ -13,7 +12,6 @@ using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
 using System.Text;
-using System.Threading.Tasks;
 
 // -----------------------------------------------------------------------------
 // Simple console application that initializes services and runs a small loop
@@ -33,7 +31,7 @@ builder.Services.AddDbContext<AIAgentDbContext>(op =>
 builder.Services.AddLogging(op =>
 {
     op.ClearProviders();
-    op.AddProvider(new CustomConsoleLoggerProvider(LogLevel.Information)); // Cyan logger
+    op.AddProvider(new CustomConsoleLoggerProvider(LogLevel.Information));
 });
 
 // Application services

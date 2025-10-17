@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.AI;
 
-namespace Demo_AI_Agent.Agents.ChatClient
+namespace Demo_AI_Agent.Agents.CustomChatClient
 {
     public interface ICustomChatClient
     {

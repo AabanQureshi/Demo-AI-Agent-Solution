@@ -2,7 +2,7 @@
 using System.ClientModel;
 using OpenAI.Chat;
 
-namespace Demo_AI_Agent.Agents.ChatClient
+namespace Demo_AI_Agent.Agents.CustomChatClient
 {
     public class CustomChatClient : ICustomChatClient
     {
