@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Demo-AI-Agent": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
